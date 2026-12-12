@@ -4,6 +4,8 @@ Work-order emails and PDFs become checked service tickets. Every field is valida
 
 **Try it:** https://tedkelly.dev/projects/work-order-intake/
 
+**Want it running in your business?** The [M1 n8n template pack ($69)](https://tedkelly.gumroad.com/l/wbnote) is the ready-to-run version: every setting in one Config node, alerts by email, a step-by-step setup guide for n8n Cloud or self-hosted, the Google Sheet layout, sample data, a shadow-mode test checklist and 30 days of email help. All four packs are [$149 as a bundle](https://tedkelly.gumroad.com/l/gggkd). The code here stays free under the MIT license.
+
 ![The intake demo: a messy email becomes a checked ticket, then a duplicate is sent to a person](docs/demo.gif)
 
 ## The problem
